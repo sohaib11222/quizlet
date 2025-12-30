@@ -1,0 +1,307 @@
+.class-main {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.class-banner {
+    background: #FEF3C7;
+    color: #92400E;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.875rem;
+}
+
+.class-banner-text {
+    font-weight: 600;
+}
+
+.class-banner-close {
+    background: none;
+    border: none;
+    color: #92400E;
+    cursor: pointer;
+    font-size: 1.25rem;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.class-header {
+    margin-bottom: 2rem;
+}
+
+.class-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.class-school {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #9ca3af;
+    font-size: 0.875rem;
+}
+
+.class-tabs {
+    display: flex;
+    gap: 2rem;
+    border-bottom: 2px solid #586380;
+    margin-bottom: 2rem;
+}
+
+.class-tab {
+    background: none;
+    border: none;
+    color: #9ca3af;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0.75rem 0;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.class-tab:hover {
+    color: #ffffff;
+}
+
+.class-tab.active {
+    color: #ffffff;
+}
+
+.class-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #ffffff;
+}
+
+.class-actions {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.class-action-btn {
+    background: #2E3856;
+    border: 1px solid #586380;
+    color: #ffffff;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 1.25rem;
+}
+
+.class-action-btn:hover {
+    background: #586380;
+    border-color: #3b82f6;
+}
+
+.class-context-menu {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+    background: #2E3856;
+    border: 1px solid #586380;
+    border-radius: 8px;
+    min-width: 200px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    display: none;
+    overflow: hidden;
+}
+
+.class-context-menu.show {
+    display: block;
+}
+
+.class-context-item {
+    padding: 0.75rem 1rem;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 0.875rem;
+    transition: background 0.2s ease;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.class-context-item:hover {
+    background: #586380;
+}
+
+.class-context-item.danger {
+    color: #ef4444;
+}
+
+.invite-section {
+    background: #2E3856;
+    border: 1px solid #586380;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.invite-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.invite-method {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.invite-method-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.invite-google-btn {
+    background: #2E3856;
+    border: 1px solid #586380;
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.invite-google-btn:hover {
+    background: #586380;
+    border-color: #3b82f6;
+}
+
+.google-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    background: #10b981;
+    border: 2px solid #fbbf24;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.copy-link-btn {
+    background: #3b82f6;
+    border: none;
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.copy-link-btn:hover {
+    background: #2563eb;
+}
+
+.invite-email-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.invite-email-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: #0A092D;
+    border: 1px solid #586380;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 0.875rem;
+    min-height: 120px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.invite-email-input::placeholder {
+    color: #6b7280;
+}
+
+.invite-email-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    background: #1a1a2e;
+}
+
+.invite-email-limit {
+    font-size: 0.75rem;
+    color: #9ca3af;
+    text-align: right;
+}
+
+.send-invitations-btn {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: #9ca3af;
+    border: none;
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: not-allowed;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    z-index: 100;
+}
+
+.send-invitations-btn.active {
+    background: #3b82f6;
+    cursor: pointer;
+}
+
+.send-invitations-btn.active:hover {
+    background: #2563eb;
+}
+

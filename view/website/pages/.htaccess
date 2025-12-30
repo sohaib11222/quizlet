@@ -1,0 +1,18 @@
+# Redirect exam-prep without .php to exam-prep.php
+RewriteEngine On
+
+# Redirect exam-prep to exam-prep.php (preserve query string)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^exam-prep$ exam-prep.php [L,QSA,R=301]
+
+# Redirect literature to literature.php (preserve query string)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^literature$ literature.php [L,QSA,R=301]
+
+# Redirect book-flashcards to book-flashcards.php (preserve query string)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^book-flashcards$ book-flashcards.php [L,QSA,R=301]
+

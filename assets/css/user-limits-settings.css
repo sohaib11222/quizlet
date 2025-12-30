@@ -1,0 +1,105 @@
+/* User Limits Settings Styles */
+.admin-limit-input {
+    width: 120px;
+    padding: 0.5rem 0.75rem;
+    background: #1a1a2e;
+    border: 1px solid #2d2d44;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.admin-limit-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.setting-control {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.setting-unit {
+    color: #8b8b9f;
+    font-size: 0.875rem;
+}
+
+.account-type-limits {
+    background: #1a1a2e;
+    border: 1px solid #2d2d44;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.account-type-title {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #2d2d44;
+}
+
+.account-type-title i {
+    font-size: 1.25rem;
+    color: #3b82f6;
+}
+
+.admin-actions-footer {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #2d2d44;
+}
+
+.btn-admin-save {
+    background: #3b82f6;
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: background 0.2s ease;
+}
+
+.btn-admin-save:hover {
+    background: #2563eb;
+}
+
+.btn-admin-reset {
+    background: #2d2d44;
+    color: #ffffff;
+    border: 1px solid #3d3d54;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: background 0.2s ease;
+}
+
+.btn-admin-reset:hover {
+    background: #3d3d54;
+}
+
+.admin-divider {
+    height: 1px;
+    background: #2d2d44;
+    margin: 1rem 0;
+}

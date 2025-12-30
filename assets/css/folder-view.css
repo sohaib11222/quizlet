@@ -1,0 +1,264 @@
+.folder-main {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.folder-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.folder-header-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.folder-icon {
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+.folder-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
+.folder-header-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.folder-filter-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.folder-filter-btn {
+    background: #2E3856;
+    border: 1px solid #586380;
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.folder-filter-btn.active {
+    background: #3b82f6;
+    border-color: #3b82f6;
+}
+
+.folder-filter-btn:hover {
+    background: #586380;
+}
+
+.folder-add-btn {
+    background: #2E3856;
+    border: 1px solid #586380;
+    color: #ffffff;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.folder-add-btn:hover {
+    background: #586380;
+    border-color: #3b82f6;
+}
+
+.folder-menu-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+}
+
+.folder-menu-btn:hover {
+    color: #9ca3af;
+}
+
+.folder-empty-state {
+    background: #2E3856;
+    border: 1px solid #586380;
+    border-radius: 16px;
+    padding: 4rem 2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.folder-empty-illustration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.folder-empty-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+.folder-empty-icon.folder {
+    background: #3b82f6;
+    color: #ffffff;
+}
+
+.folder-empty-icon.document {
+    background: #8b5cf6;
+    color: #ffffff;
+}
+
+.folder-empty-icon.checklist {
+    background: #f59e0b;
+    color: #ffffff;
+}
+
+.folder-empty-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.folder-empty-btn {
+    background: #3b82f6;
+    border: none;
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.folder-empty-btn:hover {
+    background: #2563eb;
+}
+
+.popular-section {
+    margin-top: 3rem;
+}
+
+.popular-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+.popular-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.popular-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #2E3856;
+    border: 1px solid #586380;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.popular-item:hover {
+    background: #586380;
+    border-color: #3b82f6;
+}
+
+.popular-item-icon {
+    font-size: 1.5rem;
+    color: #60A5FA;
+    flex-shrink: 0;
+}
+
+.popular-item-content {
+    flex: 1;
+}
+
+.popular-item-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 0.25rem;
+}
+
+.popular-item-meta {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+.popular-item-add {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.popular-item-add:hover {
+    color: #3b82f6;
+}
+
+/* Custom scrollbar for modal */
+#addStudyMaterialsModal .modal-body::-webkit-scrollbar {
+    width: 8px;
+}
+
+#addStudyMaterialsModal .modal-body::-webkit-scrollbar-track {
+    background: #0A092D;
+    border-radius: 4px;
+}
+
+#addStudyMaterialsModal .modal-body::-webkit-scrollbar-thumb {
+    background: #2E3856;
+    border-radius: 4px;
+    border: 1px solid #0A092D;
+}
+
+#addStudyMaterialsModal .modal-body::-webkit-scrollbar-thumb:hover {
+    background: #586380;
+}
+
+/* Firefox scrollbar */
+#addStudyMaterialsModal .modal-body {
+    scrollbar-width: thin;
+    scrollbar-color: #2E3856 #0A092D;
+}
+

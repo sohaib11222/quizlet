@@ -1,0 +1,129 @@
+.textbook-detail-main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.textbook-detail-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    color: #9ca3af;
+    font-size: 0.875rem;
+}
+
+.textbook-detail-breadcrumb a {
+    color: #9ca3af;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.textbook-detail-breadcrumb a:hover {
+    color: #ffffff;
+}
+
+.textbook-detail-separator {
+    color: #586380;
+}
+
+.textbook-detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.textbook-detail-title-section {
+    flex: 1;
+}
+
+.textbook-detail-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 0.5rem 0;
+}
+
+.textbook-detail-subtitle {
+    font-size: 1rem;
+    color: #9ca3af;
+    margin: 0;
+}
+
+.textbook-detail-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.textbook-detail-action-btn {
+    background: #2E3856 !important;
+    border: 1px solid #586380 !important;
+    color: #ffffff !important;
+    padding: 0.5rem 1rem !important;
+    border-radius: 8px !important;
+    font-size: 0.875rem !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.textbook-detail-action-btn:hover {
+    background: #586380 !important;
+    border-color: #3b82f6 !important;
+    color: #ffffff !important;
+}
+
+.textbook-info-card {
+    background: #2E3856;
+    border: 1px solid #586380;
+    border-radius: 12px;
+}
+
+.textbook-info-cover {
+    width: 80px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.textbook-detail-solution-section {
+    margin-top: 2rem;
+}
+
+.textbook-detail-solution-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .textbook-detail-main {
+        padding: 1rem;
+    }
+
+    .textbook-detail-title {
+        font-size: 1.5rem;
+    }
+
+    .textbook-detail-header {
+        flex-direction: column;
+    }
+
+    .textbook-detail-actions {
+        width: 100%;
+    }
+
+    .textbook-detail-action-btn {
+        flex: 1;
+        justify-content: center;
+    }
+}
+

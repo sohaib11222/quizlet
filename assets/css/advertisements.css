@@ -1,0 +1,132 @@
+/* Advertisement Styles */
+.advertisement-section {
+    margin: 2rem 0;
+    padding: 1rem 0;
+}
+
+.advertisement-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.advertisement-banner {
+    background: #2E3856;
+    border: 1px solid #2d2d44;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    width: 100%;
+}
+
+.ad-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+
+.ad-content img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto;
+    display: block;
+}
+
+.ad-label {
+    font-size: 0.75rem;
+    color: #8b8b9f;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.ad-placeholder {
+    width: 100%;
+    min-height: 90px;
+    background: #3d4a6b;
+    border: 2px dashed #586380;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.ad-placeholder:hover {
+    border-color: #3b82f6;
+    background: #4a5a7a;
+}
+
+.ad-placeholder i {
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+.ad-placeholder p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.ad-size {
+    font-size: 0.75rem;
+    color: #ffffff;
+    background: #2E3856;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+/* Vertical Advertisement (Sidebar) */
+.advertisement-sidebar {
+    margin: 1.5rem 0;
+}
+
+.advertisement-sidebar .advertisement-banner {
+    padding: 1rem;
+}
+
+.advertisement-sidebar .ad-placeholder {
+    min-height: 250px;
+    width: 100%;
+}
+
+.advertisement-sidebar .ad-size {
+    font-size: 0.7rem;
+}
+
+/* Horizontal Advertisement */
+.advertisement-horizontal .ad-placeholder {
+    min-height: 120px;
+}
+
+/* Square Advertisement */
+.advertisement-square .ad-placeholder {
+    min-height: 250px;
+    aspect-ratio: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .advertisement-section {
+        margin: 1.5rem 0;
+    }
+
+    .advertisement-banner {
+        padding: 1rem;
+    }
+
+    .ad-placeholder {
+        min-height: 70px;
+    }
+
+    .advertisement-sidebar .ad-placeholder {
+        min-height: 200px;
+    }
+}

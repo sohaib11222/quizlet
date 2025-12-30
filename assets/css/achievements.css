@@ -1,0 +1,469 @@
+.achievements-main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.achievements-header {
+    margin-bottom: 2rem;
+}
+
+.achievements-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.achievements-subtitle {
+    font-size: 1rem;
+    color: #9ca3af;
+}
+
+.achievements-content {
+    background: #2E3856;
+    border: 1px solid #586380;
+    border-radius: 16px;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.achievements-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.section-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.recently-earned-item {
+    font-size: 0.875rem;
+    color: #9ca3af;
+    margin-bottom: 1.5rem;
+}
+
+.achievement-badge {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #60A5FA 0%, #3B82F6 100%);
+    border: 3px solid #1e40af;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.achievement-badge::before {
+    content: '⭐';
+    font-size: 2rem;
+    position: absolute;
+    top: 15px;
+}
+
+.achievement-badge::after {
+    content: '';
+    position: absolute;
+    bottom: 20px;
+    width: 40px;
+    height: 30px;
+    background: #ffffff;
+    border-radius: 4px;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.calendar-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.calendar-month {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.calendar-nav {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.calendar-nav-btn {
+    background: #0A092D;
+    border: 1px solid #586380;
+    color: #ffffff;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.calendar-nav-btn:hover {
+    background: #586380;
+    border-color: #3b82f6;
+}
+
+.calendar-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.calendar-weekday {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #9ca3af;
+    font-weight: 600;
+}
+
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.5rem;
+}
+
+.calendar-day {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    color: #9ca3af;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.calendar-day.other-month {
+    color: #586380;
+}
+
+.calendar-day.current-month {
+    color: #ffffff;
+}
+
+.calendar-day.active {
+    background: #10b981;
+    color: #ffffff;
+}
+
+.calendar-day.streak {
+    background: #f59e0b;
+    color: #ffffff;
+}
+
+.calendar-day.streak::before {
+    content: '🔥';
+    position: absolute;
+    top: -8px;
+    font-size: 0.75rem;
+}
+
+.calendar-day.streak.current-day::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    width: 4px;
+    height: 4px;
+    background: #f59e0b;
+    border-radius: 50%;
+}
+
+.streak-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.streak-days {
+    font-size: 0.875rem;
+    color: #9ca3af;
+    margin-bottom: 1.5rem;
+}
+
+.streak-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.streak-flame {
+    width: 32px;
+    height: 32px;
+    background: #f59e0b;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 1.25rem;
+}
+
+.streak-flame::before {
+    content: '🔥';
+    font-size: 1.5rem;
+}
+
+.streak-flame.partial {
+    opacity: 0.5;
+    transform: scale(0.7);
+}
+
+.achievements-category {
+    margin-top: 3rem;
+}
+
+.achievements-category-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 2rem;
+}
+
+.achievements-badges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+}
+
+.achievement-badge-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.achievement-badge-hex {
+    width: 120px;
+    height: 120px;
+    position: relative;
+    margin-bottom: 1rem;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.achievement-badge-hex img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.achievement-badge-item.locked .achievement-badge-hex {
+    opacity: 0.4;
+    filter: grayscale(100%) brightness(0.5);
+}
+
+.achievement-badge-name {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 0.25rem;
+}
+
+.achievement-badge-item.locked .achievement-badge-name {
+    color: #9ca3af;
+}
+
+.achievement-badge-date {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+.achievements-subsection {
+    margin-bottom: 3rem;
+}
+
+.subsection-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+.streaks-badges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.streak-badge-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.streak-badge-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.75rem;
+    position: relative;
+}
+
+.streak-badge-item.earned .streak-badge-circle {
+    background: #FBBF24;
+    border: 4px solid #10B981;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.streak-badge-item.locked .streak-badge-circle {
+    background: #586380;
+    border: 4px solid #9ca3af;
+    opacity: 0.6;
+}
+
+.streak-badge-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.streak-badge-name {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 0.25rem;
+}
+
+.streak-badge-item.locked .streak-badge-name {
+    color: #9ca3af;
+}
+
+.streak-badge-date {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+.lifetime-badges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.lifetime-badge-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.lifetime-badge-shield {
+    width: 100px;
+    height: 120px;
+    background: #A855F7;
+    border: 3px solid #7c3aed;
+    border-radius: 12px 12px 8px 8px;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 85%, 50% 100%, 0% 85%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.75rem;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(168, 85, 247, 0.3);
+}
+
+.lifetime-badge-item.locked .lifetime-badge-shield {
+    background: #586380;
+    border-color: #9ca3af;
+    opacity: 0.6;
+    box-shadow: none;
+}
+
+.lifetime-badge-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.lifetime-badge-plus {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.lifetime-badge-name {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 0.25rem;
+}
+
+.lifetime-badge-item.locked .lifetime-badge-name {
+    color: #9ca3af;
+}
+
+.lifetime-badge-date {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+.view-all-btn {
+    background: #2E3856;
+    border: 1px solid #586380;
+    color: #ffffff;
+    padding: 0.5rem 1.5rem;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.view-all-btn:hover {
+    background: #586380;
+    border-color: #3b82f6;
+}
+
+@media (max-width: 968px) {
+    .achievements-content {
+        grid-template-columns: 1fr;
+    }
+
+    .achievements-badges-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .streaks-badges-grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+        gap: 1rem;
+    }
+
+    .lifetime-badges-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 1rem;
+    }
+}
+

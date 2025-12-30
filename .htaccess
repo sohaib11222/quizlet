@@ -1,0 +1,130 @@
+RewriteEngine On
+
+# IMPORTANT: Change RewriteBase to / for production (root domain)
+# For localhost with subdirectory, use: RewriteBase /quizyall/
+# For production root domain, use: RewriteBase /
+RewriteBase /quizyall/
+
+# Skip all rewrite rules for backend API calls - allow direct file access
+RewriteCond %{REQUEST_URI} backend/ [NC]
+RewriteRule ^ - [L]
+
+# Don't rewrite if the file or directory exists (this allows backend files to be accessed directly)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Clean URLs - Website pages
+RewriteRule ^login$ view/website/pages/login.php [L,QSA]
+RewriteRule ^login\.php$ view/website/pages/login.php [L,QSA]
+RewriteRule ^signup$ view/website/pages/signup.php [L,QSA]
+RewriteRule ^signup\.php$ view/website/pages/signup.php [L,QSA]
+RewriteRule ^teachers$ view/website/pages/teachers.php [L,QSA]
+RewriteRule ^teachers\.php$ view/website/pages/teachers.php [L,QSA]
+RewriteRule ^exam-prep$ view/website/pages/exam-prep.php [L,QSA]
+RewriteRule ^exam-prep\.php$ view/website/pages/exam-prep.php [L,QSA]
+RewriteRule ^literature$ view/website/pages/literature.php [L,QSA]
+RewriteRule ^literature\.php$ view/website/pages/literature.php [L,QSA]
+RewriteRule ^book-flashcards$ view/website/pages/book-flashcards.php [L,QSA]
+RewriteRule ^book-flashcards\.php$ view/website/pages/book-flashcards.php [L,QSA]
+
+# Clean URLs - Admin and Superadmin pages (main dashboards)
+RewriteRule ^admin$ view/superadmin/pages/admin.php [L,QSA]
+RewriteRule ^superadmin$ view/superadmin/pages/admin.php [L,QSA]
+RewriteRule ^dashboard$ view/admin/pages/dashboard.php [L,QSA]
+
+# Superadmin pages - remove folder structure
+RewriteRule ^user-management$ view/superadmin/pages/users/user-management.php [L,QSA]
+RewriteRule ^user-management\.php$ view/superadmin/pages/users/user-management.php [L,QSA]
+RewriteRule ^create-user$ view/superadmin/pages/users/create-user.php [L,QSA]
+RewriteRule ^create-user\.php$ view/superadmin/pages/users/create-user.php [L,QSA]
+RewriteRule ^edit-user$ view/superadmin/pages/users/edit-user.php [L,QSA]
+RewriteRule ^edit-user\.php$ view/superadmin/pages/users/edit-user.php [L,QSA]
+RewriteRule ^study-set-management$ view/superadmin/pages/study-set/study-set-management.php [L,QSA]
+RewriteRule ^study-set-management\.php$ view/superadmin/pages/study-set/study-set-management.php [L,QSA]
+RewriteRule ^view-study-set$ view/superadmin/pages/study-set/view-study-set.php [L,QSA]
+RewriteRule ^view-study-set\.php$ view/superadmin/pages/study-set/view-study-set.php [L,QSA]
+RewriteRule ^approve-set$ view/superadmin/pages/study-set/approve-set.php [L,QSA]
+RewriteRule ^approve-set\.php$ view/superadmin/pages/study-set/approve-set.php [L,QSA]
+RewriteRule ^reject-set$ view/superadmin/pages/study-set/reject-set.php [L,QSA]
+RewriteRule ^reject-set\.php$ view/superadmin/pages/study-set/reject-set.php [L,QSA]
+RewriteRule ^delete-set$ view/superadmin/pages/study-set/delete-set.php [L,QSA]
+RewriteRule ^delete-set\.php$ view/superadmin/pages/study-set/delete-set.php [L,QSA]
+RewriteRule ^edit-flashcard$ view/superadmin/pages/study-set/edit-flashcard.php [L,QSA]
+RewriteRule ^edit-flashcard\.php$ view/superadmin/pages/study-set/edit-flashcard.php [L,QSA]
+RewriteRule ^category-management$ view/superadmin/pages/category/category-management.php [L,QSA]
+RewriteRule ^category-management\.php$ view/superadmin/pages/category/category-management.php [L,QSA]
+RewriteRule ^create-category$ view/superadmin/pages/category/create-category.php [L,QSA]
+RewriteRule ^create-category\.php$ view/superadmin/pages/category/create-category.php [L,QSA]
+RewriteRule ^edit-category$ view/superadmin/pages/category/edit-category.php [L,QSA]
+RewriteRule ^edit-category\.php$ view/superadmin/pages/category/edit-category.php [L,QSA]
+RewriteRule ^subject-management$ view/superadmin/pages/subjects/subject-management.php [L,QSA]
+RewriteRule ^create-subject$ view/superadmin/pages/subjects/create-subject.php [L,QSA]
+RewriteRule ^edit-subject$ view/superadmin/pages/subjects/edit-subject.php [L,QSA]
+RewriteRule ^textbook-management$ view/superadmin/pages/textbooks/textbook-management.php [L,QSA]
+RewriteRule ^create-textbook$ view/superadmin/pages/textbooks/create-textbook.php [L,QSA]
+RewriteRule ^edit-textbook$ view/superadmin/pages/textbooks/edit-textbook.php [L,QSA]
+RewriteRule ^manage-chapters$ view/superadmin/pages/textbooks/manage-chapters.php [L,QSA]
+RewriteRule ^content-moderation$ view/superadmin/pages/content-moderation/content-moderation.php [L,QSA]
+RewriteRule ^view-content-report$ view/superadmin/pages/content-moderation/view-content-report.php [L,QSA]
+RewriteRule ^statistics-reports$ view/superadmin/pages/statistics-reports.php [L,QSA]
+RewriteRule ^notification-management$ view/superadmin/pages/notification/notification-management.php [L,QSA]
+RewriteRule ^create-notification$ view/superadmin/pages/notification/create-notification.php [L,QSA]
+RewriteRule ^edit-notification$ view/superadmin/pages/notification/edit-notification.php [L,QSA]
+RewriteRule ^view-notification$ view/superadmin/pages/notification/view-notification.php [L,QSA]
+RewriteRule ^user-limits-settings$ view/superadmin/pages/user-limits-settings.php [L,QSA]
+RewriteRule ^image-review$ view/superadmin/pages/image-review.php [L,QSA]
+RewriteRule ^advertisement-management$ view/superadmin/pages/advertisements/advertisement-management.php [L,QSA]
+
+# Admin pages - remove folder structure
+RewriteRule ^flashcards$ view/admin/pages/flashcards.php [L,QSA]
+RewriteRule ^library$ view/admin/pages/library.php [L,QSA]
+RewriteRule ^notifications$ view/admin/pages/notifications.php [L,QSA]
+RewriteRule ^settings$ view/admin/pages/settings.php [L,QSA]
+RewriteRule ^flashcard-view$ view/admin/pages/flashcard-view.php [L,QSA]
+RewriteRule ^learn$ view/admin/pages/learn.php [L,QSA]
+RewriteRule ^test$ view/admin/pages/test.php [L,QSA]
+RewriteRule ^match$ view/admin/pages/match.php [L,QSA]
+RewriteRule ^folder-view$ view/admin/pages/folder-view.php [L,QSA]
+RewriteRule ^assign-activity$ view/admin/pages/assign-activity.php [L,QSA]
+RewriteRule ^assignments-list$ view/admin/pages/assignments-list.php [L,QSA]
+RewriteRule ^activity-results$ view/admin/pages/activity-results.php [L,QSA]
+RewriteRule ^expert-solutions$ view/admin/pages/expert-solutions.php [L,QSA]
+RewriteRule ^textbook-view$ view/admin/pages/textbook-view.php [L,QSA]
+RewriteRule ^textbook-detail$ view/admin/pages/textbook-detail.php [L,QSA]
+RewriteRule ^class-view$ view/admin/pages/class-view.php [L,QSA]
+RewriteRule ^search$ view/admin/pages/search.php [L,QSA]
+RewriteRule ^blast$ view/admin/pages/blast.php [L,QSA]
+RewriteRule ^blast-live$ view/admin/pages/blast-live.php [L,QSA]
+RewriteRule ^quizlet-live$ view/admin/pages/quizlet-live.php [L,QSA]
+RewriteRule ^achievements$ view/admin/pages/achievements.php [L,QSA]
+RewriteRule ^subject-results$ view/admin/pages/subject-results.php [L,QSA]
+RewriteRule ^blocks$ view/admin/pages/blocks.php [L,QSA]
+
+# Redirect URLs with .php extension to clean URLs (remove .php)
+RewriteCond %{THE_REQUEST} \s/quizyall/(user-management|create-user|edit-user|study-set-management|view-study-set|approve-set|reject-set|delete-set|edit-flashcard|category-management|create-category|edit-category|subject-management|create-subject|edit-subject|textbook-management|create-textbook|edit-textbook|manage-chapters|content-moderation|view-content-report|statistics-reports|notification-management|create-notification|edit-notification|view-notification|user-limits-settings|image-review|advertisement-management|flashcards|library|notifications|settings|flashcard-view|learn|test|match|folder-view|assign-activity|assignments-list|activity-results|expert-solutions|textbook-view|textbook-detail|class-view|search|blast|blast-live|quizlet-live|achievements|subject-results|blocks)\.php[\s?] [NC]
+RewriteRule ^(.+?)\.php$ /quizyall/$1 [R=301,L]
+
+# Redirect old folder-based URLs to clean URLs (remove folder structure)
+RewriteCond %{THE_REQUEST} \s/quizyall/(admin|superadmin)/(.+?)/(.+?)\.php[\s?] [NC]
+RewriteRule ^(admin|superadmin)/(.+?)/(.+?)\.php$ /quizyall/$3 [R=301,L]
+RewriteCond %{THE_REQUEST} \s/quizyall/(admin|superadmin)/(.+?)\.php[\s?] [NC]
+RewriteRule ^(admin|superadmin)/(.+?)\.php$ /quizyall/$2 [R=301,L]
+
+# Fallback for any remaining admin/superadmin URLs
+RewriteRule ^admin/(.*)$ view/admin/pages/$1 [L,QSA]
+RewriteRule ^superadmin/(.*)$ view/superadmin/pages/$1 [L,QSA]
+
+# Redirect index.php to clean URL (root)
+RewriteCond %{THE_REQUEST} /quizyall/index\.php[\s?] [NC]
+RewriteRule ^index\.php$ /quizyall/ [R=301,L]
+
+# Redirect old full paths to clean URLs (301 permanent redirect)
+RewriteCond %{THE_REQUEST} /view/website/pages/(login|signup|teachers|exam-prep|literature|book-flashcards)\.php [NC]
+RewriteRule ^view/website/pages/(.*)\.php$ /quizyall/$1 [R=301,L]
+
+# Redirect old admin/superadmin paths to clean URLs
+RewriteCond %{THE_REQUEST} /view/superadmin/pages/admin\.php [NC]
+RewriteRule ^view/superadmin/pages/admin\.php$ /quizyall/admin [R=301,L]
+RewriteCond %{THE_REQUEST} /view/admin/pages/dashboard\.php [NC]
+RewriteRule ^view/admin/pages/dashboard\.php$ /quizyall/dashboard [R=301,L]
+
